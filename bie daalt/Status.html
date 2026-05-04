@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="spoj.css">
+    <style>
+        body {
+            margin: 0%;
+            padding: 0%;
+        }
+        .blue {
+            color:rgb(67, 119, 168);
+        }
+        .green {
+            color: rgb(96, 145, 119);
+            font-weight: bold;
+        }
+        .red {
+            color: rgb(146, 81, 83);
+            font-weight: bold;
+        }
+        .font1 {
+            font-family: sans-serif;
+            font-family: monospace;
+            line-height: 1.2;
+            color: white;
+            text-align: center;
+            font-weight:normal;
+            margin: 0%;
+            padding: 0%;
+        }
+        .font2 {
+            font-family: sans-serif;
+            line-height: 1.2;
+            margin-top: 0.7px;
+            margin-left: 10px;
+            font-size: 0.23cm;
+            font-weight: 100;
+            letter-spacing: -0.4px;
+            color: grey;
+        }
+        .font3 {
+            margin: 0%;
+            font-family: sans-serif;
+            color: grey;
+            margin-left: 10px;
+            font-size: 0.225cm;
+        }
+        .font4 {
+            margin: 0%;
+            font-family: sans-serif;
+            color: black;
+            margin-left: 10px;
+            font-size: 0.225cm;
+        }
+        .font31 {
+            margin: 0%;
+            font-family: sans-serif;
+            color: gray;
+            font-size: .22cm;
+        }
+        .black {
+            color: rgb(69, 69, 69);
+            font-weight: 600;
+        }
+        .as {
+            color: rgb(117, 117, 117);
+            font-family: sans-serif;
+            font-family: monospace;
+            font-size: 0.3cm;
+            font-weight: bold;
+        }
+        .Container {
+            width: 100%;
+            height: auto;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+        }
+        .A {
+            width: 77%;
+            height: auto;
+            background-color: white;
+            border: 0.1px, rgba(223, 223, 223, 0.9), solid;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .a {
+            height: 10vh;
+            width: 100%;
+            background-color:white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 0.1px,rgba(223, 223, 223, 0.9) solid;
+        }
+        .a11 {
+            height: 100%;
+            width: 40%;
+        }
+        .a1 {
+            background: url(Spere.png);
+            width: 70%;
+            height: 54%;
+            background-repeat: no-repeat;
+            background-size: cover;
+            margin-left: 13px;
+            margin-top: 10px;
+        }
+        .a1 a{
+            text-decoration: none;
+            width: 100%;
+            height: 100%;
+        }
+        .a2 {
+            width: 58%;
+            height: 100%;
+            display: flex;
+        }
+        .a21 {
+            width: 22%;
+            height: 100%;
+            display: flex;
+        }
+        .a21 a {
+            display: flex;
+            width: 100%;
+            height: 100%;
+            text-decoration: none;
+            justify-content: center;
+            align-items: center;
+        }
+        .a211 {
+            width: 20%;
+            height: 40%;
+            background: url(puzzle.svg);
+        }
+        .a22 a {
+            display: flex;
+            width: 100%;
+            height: 100%;
+            text-decoration: none;
+            justify-content: center;
+            align-items: center;
+        }
+        .a22 {
+            display: flex;
+            width: 14%;
+            height: 100%;
+        }
+
+        .a221 {
+            width: 30%;
+            height: 40%;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background: url(status.svg);
+        }
+        .a23 a{
+            display: flex;
+            text-decoration: none;
+            width: 100%;
+            height: 100%;
+            justify-content: center;
+            align-items: center;
+        }
+        .a23 {
+            height: 100%;
+            width: 14%;
+            display: flex;
+        }
+        .a231 {
+            width: 23%;
+            height: 35%;
+            background: url(ranks.svg);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        .a24 a{
+            width: 100%;
+            height: 100%;
+            text-decoration: none;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .a24 {
+            height: 100%;
+            width: 16%;
+            display: flex;
+        }
+        .a241 {
+            background: url(discuss.svg);
+            width: 30%;
+            height: 45%;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        .a25 a {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+            width: 100%;
+            height: 100%;
+        }
+        .a25 {
+            width: 18%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+        .a26 a{
+            width: 100%;
+            height: 100%;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .a26 {
+            width: 16%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .sign {
+            background: url(sign.svg);
+            width: 20%;
+            height: 30%;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        .B {
+            width: 100%;
+            height: auto;
+            display: flex;
+            flex-direction: column;
+        }
+        td,th {
+            border-color: white;
+            border: 1px solid white;
+
+        }
+        tr{
+            color: black;
+            border-collapse: separate;
+
+
+        }
+        table {
+            background-color: white;
+            border: 1px white solid;
+
+        }
+        .c {
+            height: auto;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            margin-bottom: 3%;
+        }
+        .C {
+            width: 100%;
+            height: 10vh;
+            background-color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .e {
+            width: auto;
+            height: auto;
+            display: flex;
+        }
+        .e1 {
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .e2 {
+            width: 50px;
+            height: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .e3 {
+            width: 20px;
+            height: 20px;
+            background-color: rgb(67, 119, 168);
+            border: 1px solid gray;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .e4 {
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .e5 {
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .e6 {
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .e7 {
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .e8 {
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .e9 {
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .e10 {
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .e11 {
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .e12 {
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .e13 {
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .e14 {
+            width: 40px;
+            height: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .e15 {
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .D {
+            width: 100%;
+            height: 13vh;
+            background-color: rgb(238, 238, 238);
+        }
+        .f {
+            display: flex;
+            justify-content: space-between;
+        }
+        .x2 {
+            display: flex;
+        }
+        .x3 {
+            display: flex;
+        }
+        .x4 {
+            display: flex;
+        }
+        .x5 {
+            display: flex;
+        }
+        .x6 {
+            display: flex;
+        }
+        .x7 {
+            display: flex;
+        }
+        .x8 {
+            display: flex;
+        }
+        .x9 {
+            display: flex;
+        }
+        .x10 {
+            display: flex;
+        }
+        .green {
+            background-color: #2ecc71; /* bright green */
+            color: white; /* make text visible */
+}
+
+        .orange {
+            background-color: #e67e22; /* bright orange */
+            color: white; /* make text visible */
+}
+    </style>
+</head>
+<body>
+   <div class="Container">
+        <div class="A">
+            <div class="a">
+                <div class="a11">
+                <a href="spoj.html">
+                    <div class="a1"></div>
+                </a>
+                </div>
+                <div class="a2">
+                    <div class="a21">
+                        <a href="problems.html">
+                            <div class="a211"></div>
+                            <div class="a212"><p class="as">PROBLEMS</p></div>
+                        </a>
+                    </div>
+                    <div class="a22">
+                        <a href="Status.html">
+                            <div class="a221"></div>
+                            <div class="a222"><p class="as">STATUS</p></div>
+                        </a>
+                    </div>
+                    <div class="a23">
+                        <a href="https://www.spoj.com/ranks/users/">
+                            <div class="a231"></div>
+                            <div class="a232"><p class="as">RANKS</p></div>
+                        </a>
+                    </div>
+                    <div class="a24">
+                        <a href="https://spoj.com/forum">
+                            <div class="a241"></div>
+                            <div class="a242"><p class="as">DISCUSS</p></div>
+                        </a>
+                    </div>
+                    <div class="a25">
+                        <a href="https://www.spoj.com/contests/">
+                            <div class="a242"><p class="as">CONTESTS</p></div>
+                        </a>
+                    </div>
+                    <div class="a26">
+                        <div class="sign"></div>
+                        <div class="a261"><p class="as">sign in</p></div>
+                    </div>
+                </div>
+            </div>
+            <div class="b" style="border-top:1px solid rgba(0, 0, 0, 10%);"></div>
+            <div class="B">
+                    <p style="font-weight: normal; font-family: sans-serif; font-size: 0.47cm; letter-spacing: 0.3px; margin: 0%; margin-top: 5%; text-align: center;"  >judge status</p>
+                    <div class="C">
+                        <div class="e">
+                            <div class="e1"><span class="font3"><</span></div>
+                            <div class="e2"><span class="font3">Previous</span></div>
+                            <div class="e3"><span class="font3" style="color: white;">1</span></div>
+                            <div class="e4"><span class="font3">2</span></div>
+                            <div class="e5"><span class="font3">3</span></div>
+                            <div class="e6"><span class="font3">4</span></div>
+                            <div class="e7"><span class="font3">5</span></div>
+                            <div class="e14"><span class="font3">Next</span></div>
+                            <div class="e15"><span class="font3">></span></div>
+                        </div>
+                    </div>
+            </div>
+<div class="c">
+<table>
+  <tr>
+    <th class="font3">ID</th>
+    <th class="font3">DATE</th>
+    <th class="font3">USER</th>
+    <th class="font3">PROBLEM</th>
+    <th class="font3">RESULT</th>
+    <th class="font3">TIME</th>
+    <th class="font3">MEM</th>
+    <th class="font3">LANG</th>
+  </tr>
+  <tr class="green"><td class="font4">35135806</td><td class="font4">2025-10-26 05:15:07</td><td class="font4">Deepika</td><td class="font4">Life, the Universe, and Everything</td><td class="font4">accepted</td><td class="font4">0.00</td><td class="font4">5.2M</td><td class="font4">C</td></tr>
+<tr class="orange"><td class="font4">35135803</td><td class="font4">2025-10-26 05:13:40</td><td class="font4">Deepika</td><td class="font4">Life, the Universe, and Everything</td><td class="font4">wrong answer</td><td class="font4">0.01</td><td class="font4">5.2M</td><td class="font4">C</td></tr>
+<tr class="green"><td class="font4">35135802</td><td class="font4">2025-10-26 05:12:54</td><td class="font4">tony001</td><td class="font4">Life, the Universe, and Everything</td><td class="font4">accepted</td><td class="font4">0.01</td><td class="font4">5.2M</td><td class="font4">C</td></tr>
+<tr class="orange"><td class="font4">35135799</td><td class="font4">2025-10-26 05:10:45</td><td class="font4">tony001</td><td class="font4">Life, the Universe, and Everything</td><td class="font4">compilation error</td><td class="font4">-</td><td class="font4">-</td><td class="font4">C</td></tr>
+<tr class="orange"><td class="font4">35135797</td><td class="font4">2025-10-26 05:10:15</td><td class="font4">tony001</td><td class="font4">Life, the Universe, and Everything</td><td class="font4">compilation error</td><td class="font4">-</td><td class="font4">-</td><td class="font4">ADA95</td></tr>
+<tr class="green"><td class="font4">35135791</td><td class="font4">2025-10-26 05:04:07</td><td class="font4">Reinhart</td><td class="font4">Fashion Shows</td><td class="font4">accepted</td><td class="font4">0.02</td><td class="font4">5.2M</td><td class="font4">CPP14</td></tr>
+<tr class="orange"><td class="font4">35135788</td><td class="font4">2025-10-26 05:00:31</td><td class="font4">Ace</td><td class="font4">Party Schedule</td><td class="font4">wrong answer</td><td class="font4">0.01</td><td class="font4">5.2M</td><td class="font4">C++ 4.3.2</td></tr>
+<tr class="green"><td class="font4">35135778</td><td class="font4">2025-10-26 04:53:24</td><td class="font4">dav</td><td class="font4">Move it, please!</td><td class="font4">accepted</td><td class="font4">0.76</td><td class="font4">5.2M</td><td class="font4">C++ 4.3.2</td></tr>
+<tr class="orange"><td class="font4">35135762</td><td class="font4">2025-10-26 04:41:38</td><td class="font4">Murasame</td><td class="font4">Life, the Universe, and Everything</td><td class="font4">time limit exceeded</td><td class="font4">-</td><td class="font4">5.2M</td><td class="font4">BF</td></tr>
+<tr class="green"><td class="font4">35135759</td><td class="font4">2025-10-26 04:38:45</td><td class="font4">suvas</td><td class="font4">Life, the Universe, and Everything</td><td class="font4">accepted</td><td class="font4">0.01</td><td class="font4">5.2M</td><td class="font4">CPP14-CLANG</td></tr>
+<tr class="orange"><td class="font4">35135754</td><td class="font4">2025-10-26 04:35:12</td><td class="font4">suvas</td><td class="font4">Life, the Universe, and Everything</td><td class="font4">compilation error</td><td class="font4">-</td><td class="font4">-</td><td class="font4">CPP14-CLANG</td></tr>
+<tr class="orange"><td class="font4">35135745</td><td class="font4">2025-10-26 04:27:40</td><td class="font4">Murasame</td><td class="font4">Life, the Universe, and Everything</td><td class="font4">time limit exceeded</td><td class="font4">-</td><td class="font4">5.2M</td><td class="font4">BF</td></tr>
+<tr class="green"><td class="font4">35135744</td><td class="font4">2025-10-26 04:25:12</td><td class="font4">Sabrina</td><td class="font4">Divisor Summation</td><td class="font4">accepted</td><td class="font4">0.08</td><td class="font4">11M</td><td class="font4">CPP14</td></tr>
+<tr class="green"><td class="font4">35135741</td><td class="font4">2025-10-26 04:19:51</td><td class="font4">praneeth</td><td class="font4">Transform the Expression</td><td class="font4">accepted</td><td class="font4">0.26</td><td class="font4">57M</td><td class="font4">JAVA</td></tr>
+<tr class="green"><td class="font4">35135740</td><td class="font4">2025-10-26 04:19:40</td><td class="font4">sean</td><td class="font4">Marble & store</td><td class="font4">accepted</td><td class="font4">0.40</td><td class="font4">5.2M</td><td class="font4">C++ 4.3.2</td></tr>
+<tr class="orange"><td class="font4">35135739</td><td class="font4">2025-10-26 04:19:00</td><td class="font4">praneeth</td><td class="font4">Transform the Expression</td><td class="font4">compilation error</td><td class="font4">-</td><td class="font4">-</td><td class="font4">JAVA</td></tr>
+<tr class="orange"><td class="font4">35135738</td><td class="font4">2025-10-26 04:18:17</td><td class="font4">sean</td><td class="font4">Marble & store</td><td class="font4">wrong answer</td><td class="font4">0.37</td><td class="font4">5.2M</td><td class="font4">C++ 4.3.2</td></tr>
+<tr class="orange"><td class="font4">35135736</td><td class="font4">2025-10-26 04:16:26</td><td class="font4">praneeth</td><td class="font4">Substring Check (Bug Funny)</td><td class="font4">runtime error (SIGXFSZ)</td><td class="font4">0.44</td><td class="font4">5.2M</td><td class="font4">BF</td></tr>
+<tr class="orange"><td class="font4">35135735</td><td class="font4">2025-10-26 04:16:14</td><td class="font4">sean</td><td class="font4">Marble & store</td><td class="font4">wrong answer</td><td class="font4">0.35</td><td class="font4">5.2M</td><td class="font4">C++ 4.3.2</td></tr>
+<tr class="orange"><td class="font4">35135734</td><td class="font4">2025-10-26 04:14:49</td><td class="font4">Mandy_173</td><td class="font4">HELP ABHISHEK(version-II)</td><td class="font4">time limit exceeded</td><td class="font4">-</td><td class="font4">5.2M</td><td class="font4">CPP14</td></tr>
+
+</table>
+</div>
+                    <div class="D">
+            <div class="f">
+                <p class="font3" style="margin-top: 2%;">About | Tutorial | Tools | Clusters | Credits | API | Widgets</p>
+                <p class="font3" style="margin-right: 10px; margin-top: 2%;"> RSS </p>
+            </div>
+            <div class="g">
+                <p class="font3" style="margin-top:1%;">Legal: Terms of Service | Privacy Policy | GDPR Info</p>
+            </div>
+        </div>
+
+        </div>
+        <div class="h">
+            <p class="font3" style="margin-top: 2%;">© Spoj.com. All Rights Reserved. Spoj uses Sphere Engine™ © by Sphere Research Labs.</p>
+   </div> 
+        </div>
+    </div> 
+</body>
+</html> 

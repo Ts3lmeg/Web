@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            display: flex;
+            margin: 0%;
+            padding: 0%;
+            background-color: black;
+        }
+        .A {
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            background-color: blue;
+            justify-content: center;
+            align-items: center;
+        }
+        .a {
+            width: 30%;
+            height: 70%;
+            display: flex;
+            background-color: white;
+            align-items: center;
+            flex-direction: column;
+        }
+        .b {
+            display: flex;
+            width: 100%;
+            height: 90%;
+            background-color: aliceblue;
+            flex-direction: column;
+            align-items: center;
+        }
+        .c {
+            width: 100%;
+            height: 10%;
+            background-color: aqua;
+            text-align: center;
+        }
+        #email {
+            width: 60%;
+            height: 5%;
+            border: none;
+            background-color: rgb(240, 240, 240);
+            border-bottom: solid 1px black;
+        }
+        #password {
+            margin: 2.5%;
+            width: 60%;
+            height: 5%;
+            border: none;
+            background-color: rgb(240, 240, 240);
+            border-bottom: solid 1px black;
+        }
+        .button {
+            width: 60%;
+            height: 5%;
+            background-color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="A">
+        <div class="a">
+            <div class="c">
+                <p>Sign in</p>
+            </div>
+            <div class="b">
+                <p style="margin-top: 20%;">Email:</p>
+                <input id="email">
+                <p>Password:</p>
+                <input id="password", type="password">
+                <button class="button" onclick="signin()">Sign in</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        function signin() {
+            const a = document.getElementById("email").value;
+            const b = document.getElementById("password").value;
+            const A = "tselmeg";
+            const B = "0000";
+            if (a == A && b == B) {
+                alert("Successfully logged in");
+            }else {
+                alert("Email or password is incorrect");
+            }   
+            
+
+        }
+    </script>
+</body>
+</html>

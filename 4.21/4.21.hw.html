@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="w-full h-auto flex bg-gray-200 justify-center pt-30">
+    <div class=" h-auto bg-white grid grid-cols-1 lg:grid-cols-4">
+        <input type="text" placeholder="Product name" class="border border-[1px] border-gray-200 py-1 px-1 rounded-[10px]" id="product">
+        <input type="number" placeholder="Price" class="border border-[1px] border-gray-200 py-1 px-1 rounded-[10px]" id="price">
+        <input type="text"placeholder="Description" class="border border-[1px] border-gray-200 py-1 px-1 rounded-[10px]" id="description">
+        <button onclick="clicked()" class="text-white hover:bg-blue-600 bg-blue-500 w-60 py-1 px-1 rounded-[10px]">Add</button>
+        <div id="b"></div>
+        <script>
+            function clicked() {
+                const p = document.getElementById("product");
+                const n = document.getElementById("price");
+                const d = document.getElementById("description");
+                const a = document.createElement("div")
+                a.innerHTML = `
+                <h1 id="text1"></h1>
+                <h1 id="text2"></h1>
+                <h1 id="text3"></h1>
+                <button class="bg-blue-400 text-white p-[2px] rounded-lg" id="Delete" onclick='this.parentElement.remove()'>Delete</button>
+                `
+                a.style.cssText = `
+                width: auto;
+                height: auto;
+                padding: 10px;
+                border: 1px solid black;
+                margin: 5px;
+                border-radius: 10px;
+                `
+                a.querySelector("#text1").innerText = 'Name:' + " " + p.value;
+                a.querySelector("#text2").innerText = 'Price:' + " " + n.value;
+                a.querySelector("#text3").innerText = 'Info:' + " " + d.value;
+                document.getElementById("b").appendChild(a);
+            }
+            
+        </script>
+    </div>
+  </body>
+</html>

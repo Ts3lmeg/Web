@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <div id="users" class="flex grid grid-cols-4 p-5 w-full h-auto gap-4 overflow-y-hidden bg-black"></div>
+    <script>
+        async function user() {
+            let i = 0; 
+            const a = document.getElementById('users');
+            a.innerText = "Loading...";
+
+            const A = await fetch("https://jsonplaceholder.typicode.com/photos");
+            const B = await A.json();
+
+            a.innerText = '';
+            B.map(user => {
+                if (i != 20) {
+                    const list = document.createElement('div');
+                    list.innerHTML = `
+                    <img src = '${user.thumbnailUrl}' class="w-full h-[50vh]">
+                    `
+                    i++;
+
+                    a.appendChild(list);
+                }
+            })
+        }
+        user();
+    </script>
+  </body>
+</html>

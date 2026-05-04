@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="flex justify-center items-center width-full height-[100vh] flex-col">
+    <div>
+      <input type="text" id="a">
+      <input type="text" id="a1">
+      <button onclick="c()">click</button>
+    </div>
+    <div id="asd" class="flex"></div>
+    <script>
+      function c() {
+        const a = document.getElementById('a')
+        const b = document.getElementById('a1')
+        let A = document.createElement("div")
+        A.innerHTML = `
+        <p>${a.value}</p>
+        <p>${b.value}</p>
+        <button onclick="this.parentElement.remove()">Delete</button>
+        `
+        A.style.cssText = `
+        margin: 5;
+        padding: 5;
+        border: 1px solid black;
+        width: auto;
+        height: auto;
+        `
+        document.getElementById('asd').appendChild(A)
+      }
+
+    </script>
+  </body>
+</html>

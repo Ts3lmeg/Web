@@ -1,0 +1,183 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        body {
+            padding: 0%;
+            margin: 0%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+  </head>
+  <body>
+    <div class="w-90 h-screen flex bg-black flex-col">
+        <div class="h-[40%] w-full flex items-end justify-end flex-col">
+            <h1 class="text-white font-bold text-[1.2cm] mr-5" id="check"></h1>
+        </div>
+        <div class="h-[60%] w-full flex justify-center">
+            <div class="grid grid-cols-4 grid-rows-5 w-[95%] h-[95%] gap-2">
+                <button class="w-full h-full bg-zinc-400 rounded-full flex justify-center items-center" onclick="del()">
+                    <img src="delete1.svg" class="w-12" alt="">
+                </button>
+                <button class="full h-full bg-zinc-400 rounded-full text-white text-[0.8cm] font-semibold" onclick="C()">C</button>
+                <button class="full h-full bg-zinc-400 rounded-full text-white text-[0.8cm] font-semibold" onclick="left()">%</button>
+                <button class="full h-full bg-yellow-500 rounded-full text-white text-[0.8cm] font-semibold" onclick="divide()">/</button>
+                <button class="full h-full bg-zinc-600 rounded-full text-white text-[0.8cm] font-semibold" onclick="a(7)">7</button>
+                <button class="full h-full bg-zinc-600 rounded-full text-white text-[0.8cm] font-semibold" onclick="a(8)">8</button>
+                <button class="full h-full bg-zinc-600 rounded-full text-white text-[0.8cm] font-semibold" onclick="a(9)">9</button>
+                <button class="full h-full bg-yellow-500 rounded-full text-white text-[0.8cm] font-semibold" onclick="multiply()">*</button>
+                <button class="full h-full bg-zinc-600 rounded-full text-white text-[0.8cm] font-semibold" onclick="a(4)">4</button>
+                <button class="full h-full bg-zinc-600 rounded-full text-white text-[0.8cm] font-semibold" onclick="a(5)">5</button>
+                <button class="full h-full bg-zinc-600 rounded-full text-white text-[0.8cm] font-semibold" onclick="a(6)">6</button>
+                <button class="full h-full bg-yellow-500 rounded-full text-white text-[0.8cm] font-semibold" onclick="minus()">-</button>
+                <button class="full h-full bg-zinc-600 rounded-full text-white text-[0.8cm] font-semibold" onclick="a(1)">1</button>
+                <button class="full h-full bg-zinc-600 rounded-full text-white text-[0.8cm] font-semibold" onclick="a(2)">2</button>
+                <button class="full h-full bg-zinc-600 rounded-full text-white text-[0.8cm] font-semibold" onclick="a(3)">3</button>
+                <button class="full h-full bg-yellow-500 rounded-full text-white text-[0.8cm] font-semibold" onclick="add()">+</button>
+                <button class="full h-full bg-zinc-600 rounded-full text-white text-[0.8cm] font-semibold" onclick="am()">+/-</button>
+                <button class="full h-full bg-zinc-600 rounded-full text-white text-[0.8cm] font-semibold" onclick="a(0)">0</button>
+                <button class="full h-full bg-zinc-600 rounded-full text-white text-[0.8cm] font-semibold" onclick="decimal()">.</button>
+                <button class="full h-full bg-yellow-500 rounded-full text-white text-[0.8cm] font-semibold" onclick="ans()">=</button>
+            </div>
+        </div>
+    </div>
+    <script>
+        let A = 0, u = 0, B = 0, s = 0, eesh = true, dec = false, i = 1
+        document.getElementById('check').innerText = A
+        function C() {
+            A = 0
+            B = 0
+            s = 0
+            document.getElementById('check').innerText = 0
+            eesh = true
+        }
+        function del() {
+            if (A > 9) {
+                A = Math.trunc(A / 10)
+                B = 0
+            }
+            else if(A > 0) {
+                A = 0
+            }
+            document.getElementById('check').innerText = A
+        }
+        function add(){
+            if (dec == true) {
+                B = A / i
+                i = 1
+                dec = false
+            }else {
+                B = A
+            }
+            document.getElementById('check').innerText += '+'
+            A = 0
+            s = 1
+            dec = false
+        }
+        function minus(){
+            if (dec == true) {
+                B = A / i
+            }else {
+                B = A
+            }
+            document.getElementById('check').innerText += '-'
+            A = 0
+            s = 2
+            dec = false
+        }
+        function multiply(){
+            if (dec == true) {
+                B = A / i
+            }else {
+                B = A
+            }
+            document.getElementById('check').innerText += '*'
+            A = 0
+            s = 3
+            dec = false
+        }
+        function divide(){
+            if (dec == true) {
+                B = A / i
+            }else {
+                B = A
+            }
+            document.getElementById('check').innerText += '/'
+            A = 0
+            s = 4
+            dec = false
+        }
+        function left(){
+            B = A
+            document.getElementById('check').innerText += '%'   
+            A = 0
+            s = 5
+            dec = false
+        }
+        function am(){
+            A = A * (-1)
+            console.log(A)
+            document.getElementById('check').innerText = A
+
+        }
+        function a(n){  
+            if (eesh == true) {
+                document.getElementById('check').innerText = n
+                eesh = false
+                A = 0
+            }else {
+                document.getElementById('check').innerText += n
+            }
+            if (dec == true) {
+                A = A + (n / i)
+                i = i * 10
+            }else {
+                A = A * 10 + n
+            }
+
+                console.log(i)
+            }
+        function decimal(){
+            if (dec == true) {
+                dec = false
+                i = 1
+            }else {
+                dec = true
+                document.getElementById('check').innerText += '.'
+            }
+        }
+        
+        function ans() {
+            if (dec == true) {
+                A = A / i
+                dec = false
+                i = 1  
+                console.log(A, B)
+            }
+            if (s == 1) {
+                A = A  + B
+            }
+            if (s == 2) {
+                A = B - A
+            }
+            if (s == 3) {
+                A = A * B
+            }
+            if (s == 4) {
+                A = B / A
+            }
+            if (s == 5) {
+                A = B % A
+            }
+            document.getElementById('check').innerText = A
+            B = 0
+
+        }
+    </script>
+  </body>
+</html>

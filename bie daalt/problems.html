@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="spoj.css">
+    <style>
+        body {
+            margin: 0%;
+            padding: 0%;
+        }
+        .blue {
+            color:rgb(67, 119, 168);
+        }
+        .green {
+            color: rgb(96, 145, 119);
+            font-weight: bold;
+        }
+        .red {
+            color: rgb(146, 81, 83);
+            font-weight: bold;
+        }
+        .font1 {
+            font-family: sans-serif;
+            font-family: monospace;
+            line-height: 1.2;
+            color: white;
+            text-align: center;
+            font-weight:normal;
+            margin: 0%;
+            padding: 0%;
+        }
+        .font2 {
+            font-family: sans-serif;
+            line-height: 1.2;
+            margin-top: 0.7px;
+            margin-left: 10px;
+            font-size: 0.23cm;
+            font-weight: 100;
+            letter-spacing: -0.4px;
+            color: grey;
+        }
+        .font3 {
+            margin: 0%;
+            font-family: sans-serif;
+            color: grey;
+            margin-left: 10px;
+            font-size: 0.225cm;
+        }
+        .font31 {
+            margin: 0%;
+            font-family: sans-serif;
+            color: gray;
+            font-size: .22cm;
+        }
+        .black {
+            color: rgb(69, 69, 69);
+            font-weight: 600;
+        }
+        .as {
+            color: rgb(117, 117, 117);
+            font-family: sans-serif;
+            font-family: monospace;
+            font-size: 0.3cm;
+            font-weight: bold;
+        }
+        .Container {
+            width: 100%;
+            height: auto;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+        }
+        .A {
+            width: 77%;
+            height: auto;
+            background-color: white;
+            border: 0.1px, rgba(223, 223, 223, 0.9), solid;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .a {
+            height: 10vh;
+            width: 100%;
+            background-color:white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .a11 {
+            height: 100%;
+            width: 40%;
+        }
+        .a1 {
+            background: url(Spere.png);
+            width: 70%;
+            height: 54%;
+            background-repeat: no-repeat;
+            background-size: cover;
+            margin-left: 13px;
+            margin-top: 10px;
+        }
+        .a1 a{
+            text-decoration: none;
+            width: 100%;
+            height: 100%;
+        }
+        .a2 {
+            width: 58%;
+            height: 100%;
+            display: flex;
+        }
+        .a21 {
+            width: 22%;
+            height: 100%;
+            display: flex;
+        }
+        .a21 a {
+            display: flex;
+            width: 100%;
+            height: 100%;
+            text-decoration: none;
+            justify-content: center;
+            align-items: center;
+        }
+        .a211 {
+            width: 20%;
+            height: 40%;
+            background: url(puzzle.svg);
+        }
+        .a22 a {
+            display: flex;
+            width: 100%;
+            height: 100%;
+            text-decoration: none;
+            justify-content: center;
+            align-items: center;
+        }
+        .a22 {
+            display: flex;
+            width: 14%;
+            height: 100%;
+        }
+
+        .a221 {
+            width: 30%;
+            height: 40%;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background: url(status.svg);
+        }
+        .a23 a{
+            display: flex;
+            text-decoration: none;
+            width: 100%;
+            height: 100%;
+            justify-content: center;
+            align-items: center;
+        }
+        .a23 {
+            height: 100%;
+            width: 14%;
+            display: flex;
+        }
+        .a231 {
+            width: 23%;
+            height: 35%;
+            background: url(ranks.svg);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        .a24 a{
+            width: 100%;
+            height: 100%;
+            text-decoration: none;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .a24 {
+            height: 100%;
+            width: 16%;
+            display: flex;
+        }
+        .a241 {
+            background: url(discuss.svg);
+            width: 30%;
+            height: 45%;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        .a25 a {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+            width: 100%;
+            height: 100%;
+        }
+        .a25 {
+            width: 18%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+        .a26 a{
+            width: 100%;
+            height: 100%;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .a26 {
+            width: 16%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .sign {
+            background: url(sign.svg);
+            width: 20%;
+            height: 30%;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        .b {
+            width: 97%;
+            height: 4vh;
+            background-color: rgb(245, 245, 245);
+            display: flex;
+        }
+        .B {
+            width: 100%;
+            height: auto;
+            display: flex;
+        }
+        .c {
+            width: 70%;
+            background-color: white;
+            height: 205vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .d {
+            width: 30%;
+            height: auto;
+            display: flex;
+        }
+        .d1 {
+            width: 94%;
+            height: 40vh;
+            display: flex;
+            flex-direction: column;
+            margin-left: 5px;
+            margin-top: 5%;
+            border: 1px solid rgb(185, 185, 185);
+            align-items: center;
+        }
+        .d11 {
+            width: 100%;
+            height: 10%;
+            background-color: rgb(238, 238, 238);
+        }
+        .d12 {
+            width: 100%;
+            height: 75%;
+            background-color: white;
+        }
+        .d13 {
+            width: 90%;
+            height: 10%;
+            border: 1px solid rgb(176, 176, 176)
+        }
+        td,th {
+            background-color: white;
+            border-color: white;
+            border: 1px solid white;
+            border-top: 1px solid rgb(116, 116, 116);
+
+        }
+        tr{
+            color: black;
+            border-collapse: separate;
+
+
+        }
+        table {
+            background-color: white;
+            border: 1px white solid;
+
+        }
+        .C {
+            width: 100%;
+            height: 10vh;
+            background-color: white;
+            display: flex;
+            align-items: center;
+        }
+        .e {
+            width: auto;
+            height: auto;
+            display: flex;
+            margin-left: 10%;
+        }
+        .e1 {
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .e2 {
+            width: 50px;
+            height: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .e3 {
+            width: 20px;
+            height: 20px;
+            background-color: rgb(67, 119, 168);
+            border: 1px solid gray;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .e4 {
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .e5 {
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .e6 {
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .e7 {
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .e8 {
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .e9 {
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .e10 {
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .e11 {
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .e12 {
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .e13 {
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .e14 {
+            width: 40px;
+            height: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .e15 {
+            width: 20px;
+            height: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .D {
+            width: 100%;
+            height: 13vh;
+            background-color: rgb(238, 238, 238);
+        }
+        .f {
+            display: flex;
+            justify-content: space-between;
+        }
+        .x2 {
+            display: flex;
+        }
+        .x3 {
+            display: flex;
+        }
+        .x4 {
+            display: flex;
+        }
+        .x5 {
+            display: flex;
+        }
+        .x6 {
+            display: flex;
+        }
+        .x7 {
+            display: flex;
+        }
+        .x8 {
+            display: flex;
+        }
+        .x9 {
+            display: flex;
+        }
+        .x10 {
+            display: flex;
+        }
+    </style>
+</head>
+<body>
+   <div class="Container">
+        <div class="A">
+            <div class="a">
+                <div class="a11">
+                <a href="spoj.html">
+                    <div class="a1"></div>
+                </a>
+                </div>
+                <div class="a2">
+                    <div class="a21">
+                        <a href="problems.html">
+                            <div class="a211"></div>
+                            <div class="a212"><p class="as">PROBLEMS</p></div>
+                        </a>
+                    </div>
+                    <div class="a22">
+                        <a href="Status.html">
+                            <div class="a221"></div>
+                            <div class="a222"><p class="as">STATUS</p></div>
+                        </a>
+                    </div>
+                    <div class="a23">
+                        <a href="https://www.spoj.com/ranks/users/">
+                            <div class="a231"></div>
+                            <div class="a232"><p class="as">RANKS</p></div>
+                        </a>
+                    </div>
+                    <div class="a24">
+                        <a href="https://spoj.com/forum">
+                            <div class="a241"></div>
+                            <div class="a242"><p class="as">DISCUSS</p></div>
+                        </a>
+                    </div>
+                    <div class="a25">
+                        <a href="https://www.spoj.com/contests/">
+                            <div class="a242"><p class="as">CONTESTS</p></div>
+                        </a>
+                    </div>
+                    <div class="a26">
+                        <div class="sign"></div>
+                        <div class="a261"><p class="as">sign in</p></div>
+                    </div>
+                </div>
+            </div>
+            <div class="b" style="border-top:1px solid rgba(0, 0, 0, 10%);">
+                <p class="font3" style="color: rgb(67, 119, 168); font-weight: bold;">Classical</p>
+                <p class="font3" style="color: rgb(67, 119, 168);">Challenge</p>
+                <p class="font3" style="color: rgb(67, 119, 168);">Partial</p>
+                <p class="font3" style="color: rgb(67, 119, 168);">Tutorial</p>
+                <p class="font3" style="color: rgb(67, 119, 168);">Riddle</p>
+                <p class="font3" style="color: rgb(67, 119, 168);">Basics</p>
+            </div>
+            <div class="B">
+                <div class="c">
+                    <p style="font-weight: normal; font-family: sans-serif; font-size: 0.47cm; letter-spacing: 0.3px; margin: 0%; margin-top: 5%; text-align: center;"  >list of classical problems</p>
+                    <table border style="border-color: white; background-color: white;" class="font3">
+                    <tr><td class="blue" style="font-weight: bold; border: 1px solid white;">ID</td><td class="blue" style="font-weight: bold; border: 1px solid white;">NAME</td><td class="blue" style="font-weight: bold; border: 1px solid white;">QUALITY</td><td class="blue" style="font-weight: bold; border: 1px solid white;">USERS</td><td class="blue" style="font-weight: bold; border: 1px solid white;" >acc %</td></tr>
+                    <tr><td class="black">1</td><td class="blue">Life, the Universe, and Everything</td><td class="green">304</td><td class="blue">224210</td><td class="blue">33.19</td></tr>
+<tr><td class="black">2</td><td class="blue">Prime Generator</td><td class="green">631</td><td class="blue">83546</td><td class="blue">16.34</td></tr>
+<tr><td class="black">3</td><td class="blue">Substring Check (Bug Funny)</td><td class="green">9</td><td class="blue">1083</td><td class="blue">6.94</td></tr>
+<tr><td class="black">4</td><td class="blue">Transform the Expression</td><td class="green">258</td><td class="blue">44480</td><td class="blue">49.50</td></tr>
+<tr><td class="black">5</td><td class="blue">The Next Palindrome</td><td class="green">452</td><td class="blue">20793</td><td class="blue">10.84</td></tr>
+<tr><td class="black">6</td><td class="blue">Simple Arithmetics</td><td class="green">12</td><td class="blue">3091</td><td class="blue">11.99</td></tr>
+<tr><td class="black">7</td><td class="blue">The Bulk!</td><td class="green">6</td><td class="blue">537</td><td class="blue">14.81</td></tr>
+<tr><td class="black">8</td><td class="blue">Complete the Sequence!</td><td class="green">32</td><td class="blue">4543</td><td class="blue">36.75</td></tr>
+<tr><td class="black">9</td><td class="blue">Direct Visibility</td><td class="green">4</td><td class="blue">268</td><td class="blue">11.63</td></tr>
+<tr><td class="black">10</td><td class="blue">Complicated Expressions</td><td class="green">11</td><td class="blue">1587</td><td class="blue">31.62</td></tr>
+<tr><td class="black">11</td><td class="blue">Factorial</td><td class="green">175</td><td class="blue">60890</td><td class="blue">45.18</td></tr>
+<tr><td class="black">12</td><td class="blue">The Game of Master-Mind</td><td class="green">1</td><td class="blue">801</td><td class="blue">44.14</td></tr>
+<tr><td class="black">13</td><td class="blue">Hotline</td><td class="green">2</td><td class="blue">216</td><td class="blue">15.93</td></tr>
+<tr><td class="black">14</td><td class="blue">I-Keyboard</td><td class="green">8</td><td class="blue">1319</td><td class="blue">42.66</td></tr>
+<tr><td class="black">15</td><td class="blue">The Shortest Path</td><td class="green">157</td><td class="blue">7762</td><td class="blue">24.08</td></tr>
+<tr><td class="black">16</td><td class="blue">Sphere in a tetrahedron</td><td class="green">12</td><td class="blue">3563</td><td class="blue">55.29</td></tr>
+<tr><td class="black">17</td><td class="blue">The Bytelandian Cryptographer (Act I)</td><td class="green">9</td><td class="blue">1393</td><td class="blue">41.44</td></tr>
+<tr><td class="black">18</td><td class="blue">The Bytelandian Cryptographer (Act II)</td><td class="green">4</td><td class="blue">666</td><td class="blue">28.24</td></tr>
+<tr><td class="black">19</td><td class="blue">The Bytelandian Cryptographer (Act III)</td><td class="green">1</td><td class="blue">129</td><td class="blue">34.05</td></tr>
+<tr><td class="black">20</td><td class="blue">The Bytelandian Cryptographer (Act IV)</td><td class="green">2</td><td class="blue">61</td><td class="blue">25.78</td></tr>
+<tr><td class="black">22</td><td class="blue">Triangle From Centroid</td><td class="green">10</td><td class="blue">2714</td><td class="blue">45.15</td></tr>
+<tr><td class="black">23</td><td class="blue">Pyramids</td><td class="red">-19</td><td class="blue">5744</td><td class="blue">36.68</td></tr>
+<tr><td class="black">24</td><td class="blue">Small factorials</td><td class="green">154</td><td class="blue">51569</td><td class="blue">29.68</td></tr>
+<tr><td class="black">25</td><td class="blue">Pouring water</td><td class="green">100</td><td class="blue">5599</td><td class="blue">24.44</td></tr>
+<tr><td class="black">26</td><td class="blue">Build the Fence</td><td class="green">37</td><td class="blue">2277</td><td class="blue">28.08</td></tr>
+<tr><td class="black">27</td><td class="blue">Sorting Bank Accounts</td><td class="green">53</td><td class="blue">8997</td><td class="blue">40.35</td></tr>
+<tr><td class="black">28</td><td class="blue">Help the Military Recruitment Office!</td><td class="green">8</td><td class="blue">810</td><td class="blue">16.27</td></tr>
+<tr><td class="black">29</td><td class="blue">Hash it!</td><td class="green">14</td><td class="blue">3656</td><td class="blue">24.18</td></tr>
+<tr><td class="black">30</td><td class="blue">Bytelandian Blingors Network</td><td class="green">54</td><td class="blue">3800</td><td class="blue">39.28</td></tr>
+<tr><td class="black">31</td><td class="blue">Fast Multiplication</td><td class="green">49</td><td class="blue">9050</td><td class="blue">20.69</td></tr>
+<tr><td class="black">32</td><td class="blue">A Needle in the Haystack</td><td class="green">193</td><td class="blue">11420</td><td class="blue">38.40</td></tr>
+<tr><td class="black">33</td><td class="blue">Trip</td><td class="green">17</td><td class="blue">2077</td><td class="blue">26.42</td></tr>
+<tr><td class="black">34</td><td class="blue">Run Away</td><td class="green">2</td><td class="blue">542</td><td class="blue">22.43</td></tr>
+<tr><td class="black">35</td><td class="blue">Equipment Box</td><td class="green">6</td><td class="blue">1330</td><td class="blue">14.47</td></tr>
+<tr><td class="black">36</td><td class="blue">Secret Code</td><td class="green">6</td><td class="blue">554</td><td class="blue">35.27</td></tr>
+<tr><td class="black">37</td><td class="blue">The Proper Key</td><td class="green">1</td><td class="blue">144</td><td class="blue">14.06</td></tr>
+<tr><td class="black">38</td><td class="blue">Labyrinth</td><td class="green">98</td><td class="blue">5365</td><td class="blue">25.83</td></tr>
+<tr><td class="black">39</td><td class="blue">Piggy-Bank</td><td class="green">140</td><td class="blue">8261</td><td class="blue">35.53</td></tr>
+<tr><td class="black">40</td><td class="blue">Lifting the Stone</td><td class="green">6</td><td class="blue">1655</td><td class="blue">23.84</td></tr>
+<tr><td class="black">41</td><td class="blue">Play on Words</td><td class="green">43</td><td class="blue">3320</td><td class="blue">19.60</td></tr>
+<tr><td class="black">42</td><td class="blue">Adding Reversed Numbers</td><td class="green">103</td><td class="blue">88911</td><td class="blue">48.71</td></tr>
+<tr><td class="black">43</td><td class="blue">Copying Books</td><td class="green">45</td><td class="blue">2856</td><td class="blue">25.84</td></tr>
+<tr><td class="black">44</td><td class="blue">Substitution Cipher</td><td class="green">3</td><td class="blue">343</td><td class="blue">13.86</td></tr>
+<tr><td class="black">45</td><td class="blue">Commedia dell Arte</td><td class="green">2</td><td class="blue">252</td><td class="blue">32.14</td></tr>
+<tr><td class="black">47</td><td class="blue">Skyscraper Floors</td><td class="green">8</td><td class="blue">296</td><td class="blue">12.72</td></tr>
+<tr><td class="black">48</td><td class="blue">Glass beads</td><td class="green">29</td><td class="blue">3482</td><td class="blue">38.10</td></tr>
+<tr><td class="black">49</td><td class="blue">Hares and Foxes</td><td class="green">1</td><td class="blue">121</td><td class="blue">7.93</td></tr>
+<tr><td class="black">50</td><td class="blue">Invitation Cards</td><td class="green">29</td><td class="blue">1785</td><td class="blue">43.09</td></tr>
+<tr><td class="black">51</td><td class="blue">Fake Tournament</td><td class="green">43</td><td class="blue">1821</td><td class="blue">26.92</td></tr>
+<tr><td class="black">54</td><td class="blue">Julka</td><td class="green">165</td><td class="blue">23454</td><td class="blue">27.56</td></tr>
+
+                    </table>
+                </div>
+                <div class="d">
+                    <div class="d1">
+                        <div class="d11"><span class="font3" style="color: black; margin-bottom: 10%;">Most popular tags</span></div>
+                        <div class="d12">
+                            <div class="x1"><span class="font3" style="color: rgb(67, 119, 168);">#dynamic-programming (333) </span></div>
+                            <div class="x2">
+                                <p class="font3" style="color: rgb(67, 119, 168);"> #ad-hoc-1 (154)</p>
+                                <p class="font3" style="color: rgb(67, 119, 168);"> #graph-theory (125)</p>
+                            </div>
+                            <div class="x3">
+                                <p class="font3" style="color: rgb(67, 119, 168);">#math (123)</p>
+                                <p class="font3" style="color: rgb(67, 119, 168);">#number-theory (111) </p>
+                            </div>
+                            <div class="x4">
+                                <p class="font3" style="color: rgb(67, 119, 168);">#graph (111)</p>
+                                <p class="font3" style="color: rgb(67, 119, 168);">#binary-search (101) </p>
+                            </div>
+                            <div class="x5">
+                                <p class="font3" style="color: rgb(67, 119, 168);">#tree (97)</p>
+                                <p class="font3" style="color: rgb(67, 119, 168);">  #adhoc (93) </p>
+                                <p class="font3" style="color: rgb(67, 119, 168);">#bfs (83) </p>
+                            </div>
+                            <div class="x6">
+                                <p class="font3" style="color: rgb(67, 119, 168);">#sorting (68)</p>
+                                <p class="font3" style="color: rgb(67, 119, 168);">#simple-math (62) </p>
+                            </div>
+                            <div class="x7">
+                                <p class="font3" style="color: rgb(67, 119, 168);">#datastructures (54)p>
+                                <p class="font3" style="color: rgb(67, 119, 168);">#dfs (49)  </p>
+                            </div>
+                            <div class="x8">
+                                <p class="font3" style="color: rgb(67, 119, 168);">#backtracking (44)</p>
+                                <p class="font3" style="color: rgb(67, 119, 168);">#bitmasks (42)  </p>
+                            </div>
+                            <div class="x9">
+                                <p class="font3" style="color: rgb(67, 119, 168);">#greedy (41)</p>
+                                <p class="font3" style="color: rgb(67, 119, 168);">#big-numbers (40) </p>
+                            </div>
+                            <div class="x10">
+                                <p class="font3" style="color: rgb(67, 119, 168);">#basics (40)</p>
+                                <p class="font3" style="color: rgb(67, 119, 168);">#geometry (39) </p>
+                                <p class="font3" style="color: black;">and 430 more...</p>
+                            </div>
+                        </div>
+                        <div class="d13"><span class="font3">Find a tag</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="C">
+                <div class="e">
+                    <div class="e1"><span class="font3"><</span></div>
+                    <div class="e2"><span class="font3">Previous</span></div>
+                    <div class="e3"><span class="font3" style="color: white;">1</span></div>
+                    <div class="e4"><span class="font3">2</span></div>
+                    <div class="e5"><span class="font3">3</span></div>
+                    <div class="e6"><span class="font3">4</span></div>
+                    <div class="e7"><span class="font3">5</span></div>
+                    <div class="e8"><span class="font3">6</span></div>
+                    <div class="e9"><span class="font3">7</span></div>
+                    <div class="e10"><span class="font3">8</span></div>
+                    <div class="e11"><span class="font3">9</span></div>
+                    <div class="e12"><span class="font3">10</span></div>
+                    <div class="e13"><span class="font3">11</span></div>
+                    <div class="e14"><span class="font3">Next</span></div>
+                    <div class="e15"><span class="font3">></span></div>
+                </div>
+            </div>
+                    <div class="D">
+            <div class="f">
+                <p class="font3" style="margin-top: 2%;">About | Tutorial | Tools | Clusters | Credits | API | Widgets</p>
+                <p class="font3" style="margin-right: 10px; margin-top: 2%;"> RSS </p>
+            </div>
+            <div class="g">
+                <p class="font3" style="margin-top:1%;">Legal: Terms of Service | Privacy Policy | GDPR Info</p>
+            </div>
+        </div>
+
+        </div>
+        <div class="h">
+            <p class="font3" style="margin-top: 2%;">© Spoj.com. All Rights Reserved. Spoj uses Sphere Engine™ © by Sphere Research Labs.</p>
+   </div> 
+        </div>
+    </div> 
+</body>
+</html> 

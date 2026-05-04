@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="flex items-center justify-center w-full h-[100vh] bg-black">
+    <div id="mouseover" onmouseover="mouse()" onmouseout="mouse2()" class="bg-violet-600 flex flex-col w-90 h-90 justify-center items-center">
+        <div class="flex bg-white justify-center items-center mb-5">
+            <button onkeydown="keyes(event)" onclick="os()" id="wbutton" class="bg-yellow-300">Click and press any key to change keybind:</button>
+            <p id="pressedkey" class="ml-1"></p>
+        </div>
+        <p>Message:</p>
+        <input type="text"  id="inpute" class="bg-white" oninput="tinput()">
+        <button onclick="clickit()" id="click" >click</button>
+    </div>
+    <script>
+        let A = 0, a,s = 0
+        function mouse() {
+            document.getElementById('mouseover').style.backgroundColor = 'pink'
+        }
+        function mouse2() {
+            document.getElementById('mouseover').style.backgroundColor = 'violet'
+        }
+        function keyes(n) {
+            a = n.key
+            document.getElementById('pressedkey').innerText = a
+            if (A === 1) {
+                document.getElementById('wbutton').style.backgroundColor = 'yellow'
+                A = 0
+            }
+        }
+        function clickit(){
+            let message = document.getElementById('inpute').value
+            alert('message is:'+' '+message+' '+'keybind is:'+' ' +a)
+        }
+        function os(){
+            if (A === 0) {
+                document.getElementById('wbutton').style.backgroundColor = 'red'
+                A = 1
+            }
+        }
+        function tinput(){
+            if (s === 0){
+                document.getElementById('inpute').style.backgroundColor = 'lime'
+            }
+        }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Documents</title>
+  <style>
+    :root {
+      --black: #0b0b0b;
+      --muted: #6b6b6b;
+      --max-width: 1200px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Inter", system-ui, sans-serif;
+      color: #111;
+      background: #fff;
+    }
+    header {
+      background: var(--black);
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .nav-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 20px;
+    }
+    .logo {
+      width: 90px;
+      height: 28px;
+      background: #fff;
+      color: #000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 14px;
+    }
+    nav ul {
+      display: flex;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      gap: 24px;
+    }
+    nav a {
+      color: #eaeaea;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .hero {
+      width: 100%;
+      height: 260px;
+      overflow: hidden;
+    }
+    .hero img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    main {
+      max-width: var(--max-width);
+      margin: 44px auto;
+      padding: 0 20px 60px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      align-items: center;
+    }
+    .phone {
+      flex: 0 0 380px;
+      max-width: 420px;
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+      padding: 18px;
+      background: linear-gradient(180deg, #111, #000);
+    }
+    .phone img {
+      width: 100%;
+      border-radius: 12px;
+    }
+    .content {
+      flex: 1;
+      min-width: 280px;
+    }
+    h1 {
+      font-size: 32px;
+      margin-bottom: 12px;
+    }
+    p {
+      line-height: 1.5;
+      color: #444;
+    }
+    .store-buttons {
+      display: flex;
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .store-buttons img {
+      height: 45px;
+    }
+    .news-section {
+      max-width: var(--max-width);
+      margin: 40px auto 80px;
+      padding: 0 20px;
+    }
+    .news-section h2 {
+      text-align: center;
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      margin-bottom: 30px;
+    }
+    .news-scroll {
+      display: flex;
+      gap: 24px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      padding-bottom: 10px;
+      display: flex;
+      justify-content: space-evenly;
+    }
+    .news-card {
+      flex: 0 0 350px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      scroll-snap-align: start;
+      transition: transform 0.3s;
+    }
+    .news-card:hover {
+      transform: translateY(-4px);
+    }
+    .news-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .news-info {
+      padding: 16px;
+      text-align: center;
+    }
+    .news-info span {
+      display: block;
+      font-size: 12px;
+      color: #ff2aa3;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .news-info h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin: 0;
+    }
+    .clashnewsbar {
+        width: 100%;
+        display: flex;
+        height: 10vh;
+        justify-content: center;
+    }
+    .clashroyalenews {
+        background-color: rgb(44, 133, 240);
+        border-radius: 6px;
+        width: 17%;
+        height: 6vh;
+        text-align: center;
+        margin-top: 3%;
+        margin-top: 4%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.35cm;
+        font-weight: bold;
+    }
+    .seethelatest {
+        background: url(Screenshot\ 2025-10-30\ 181533.png);
+        width: 100%;
+        height: 100vh;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+    .video-section {
+      max-width: var(--max-width);
+      margin: 60px auto 100px;
+      padding: 0 20px;
+    }
+    .video-section h2 {
+      text-align: center;
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      margin-bottom: 30px;
+    }
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 24px;
+    }
+    .video-card {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+      position: relative;
+      transition: transform 0.3s;
+    }
+    .video-card:hover {
+      transform: translateY(-4px);
+    }
+    .video-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .play-btn {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 70px;
+      height: 70px;
+      background: rgba(255, 255, 255, 0.8);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .play-btn::after {
+      content: '';
+      width: 0;
+      height: 0;
+      border-left: 20px solid #000;
+      border-top: 12px solid transparent;
+      border-bottom: 12px solid transparent;
+    }
+    .video-info {
+      padding: 16px;
+      text-align: center;
+    }
+    .video-info a {
+      color: #0066ff;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .youtube-logo {
+      display: inline-block;
+      margin-left: 8px;
+      vertical-align: middle;
+      height: 18px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-inner">
+      <a href="7dayarc.html">SUPERCELL</a>
+      <nav>
+        <ul>
+          <li><a href="7dayarcgames.html">Games</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Support</a></li>
+          <li><a href="#">About Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <section class="hero">
+    <img src="https://supercell.com/images/c96611b5b4ccd331e2b4dcb797811894/hero_bg_clashroyale.612fcf42.webp" alt="Castle background">
+  </section>
+  <main>
+    <div class="phone">
+      <img src="https://supercell.com/images/ec0b5871a0476c6ff55c0719fda231d9/bg_intro_clashroyale.ebe0a281.webp" alt="Clash Royale gameplay">
+    </div>
+    <div class="content">
+      <h1>EPIC REAL-TIME CARD BATTLES</h1>
+      <p>Clash Royale is a real-time multiplayer game starring the Royales — your favourite Clash® characters and much more. Collect and upgrade dozens of cards featuring the Clash of Clans troops, spells and defenses you know and love. Knock the enemy King and Princesses from their towers to defeat your opponents and win Trophies, Crowns and glory in the Arena.</p>
+      <div class="store-buttons">
+        <img src="https://supercell.com/images/77dbc400547607641a67dc22eac80d02/appstore.c44572b2.webp" alt="App Store">
+        <img src="https://supercell.com/images/a6c4b3dfd04e9b1555218dc61217396b/googleplay.4ced544f.webp" alt="Google Play">
+      </div>
+    </div>
+  </main>
+  <section class="news-section">
+    <h2>CLASH® NEWS</h2>
+    <div class="news-scroll">
+      <div class="news-card">
+        <img src="https://clashroyale.inbox.supercell.com/9jtsgmsiuthj/5TbaxTvGSeLZwVTHGt8dGZ/4cf384736200876067753ec7214444ae/cheeest.png?w=800&h=433&fit=fill&f=center&fm=webp" alt="Triple Threat Chest">
+        <div class="news-info">
+          <span>CLASH ROYALE</span>
+          <h3>Triple Threat Lucky Chest Arrives Next Season!</h3>
+        </div>
+      </div>
+      <div class="news-card">
+        <img src="https://clashroyale.inbox.supercell.com/9jtsgmsiuthj/5sIrWMjxn4IpaFejmRdlT4/bdd5150fdb3df000c7aebb5227037d03/balance_changes_thumb.jpg?w=800&h=433&fit=fill&f=center&fm=webp" alt="Balance changes">
+        <div class="news-info">
+          <span>CLASH ROYALE</span>
+          <h3>October Balance Changes!</h3>
+        </div>
+      </div>
+    </div>
+    <div class="clashnewsbar">
+    <div class="clashroyalenews">
+        <p style="color: white; font-family: sans-serif;">CLASH ROYALE NEWS</p>
+    </div>
+    </div>
+
+  </section>
+      <div class="seethelatest"></div>
+  <section class="video-section">
+    <h2>WATCH CLASH ROYALE VIDEOS</h2>
+    <div class="video-grid">
+      <div class="video-card">
+        <img src="video1.png" alt="Card Evolution Video">
+        <div class="play-btn"></div>
+        <div class="video-info">
+          <a href="#">It’s Time To EVOLVE!</a>
+          <img src="youtube-logo.png" alt="YouTube" class="youtube-logo">
+        </div>
+      </div>
+      <div class="video-card">
+        <img src="video2.png" alt="Super Archers Video">
+        <div class="play-btn"></div>
+        <div class="video-info">
+          <a href="#">Super Archers!</a>
+          <img src="youtube-logo.png" alt="YouTube" class="youtube-logo">
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="games-section" style=" height:30vh; background-color:bisque; display: flex; align-items: center; justify-content: space-between; padding: 100px 8%; gap: 50px;">
+
+  <div class="games-text" style="flex: 1;">
+    <h2 style="font-size: 70px; font-weight: 800; margin-bottom: 20px;">Interested in working with us?</h2>
+	<button class="watch-btn">See All Positions</button>
+  </div>
+
+  <div class="games-image" style="flex:0.2;">
+    <img src="https://supercell.com/_next/static/media/mini_pekka_fl.3c7f31a8.webp" alt="Games image" style="width: 100%; height: auto; border-radius: 20px; object-fit: cover; background-color: #f0f0f0;">
+  </div>
+</section>
+
+<footer style="background-color: #000; color: #fff; padding: 60px 8%; font-family: 'Arial', sans-serif;">
+  <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 30px;">
+    <div style="flex: 1; min-width: 200px;">
+      <h2 style="font-weight: 800; letter-spacing: 2px;">SUPERCELL</h2>
+    </div>
+    <div style="flex: 2; min-width: 300px; text-align: center;">
+      <a href="#" style="color: #fff; text-decoration: none; margin: 0 15px; font-size: 14px;">Terms of Service</a>
+      <a href="#" style="color: #fff; text-decoration: none; margin: 0 15px; font-size: 14px;">Privacy Policy</a>
+      <a href="#" style="color: #fff; text-decoration: none; margin: 0 15px; font-size: 14px;">Support</a>
+      <a href="#" style="color: #fff; text-decoration: none; margin: 0 15px; font-size: 14px;">Careers</a>
+    </div>
+    <div style="flex: 1; min-width: 200px; text-align: right;">
+      <i class="fa-brands fa-twitter"></i>
+      <i class="fa-brands fa-square-instagram"></i>
+      <i class="fa-brands fa-youtube"></i>
+      <i class="fa-solid fa-comment"></i>
+    </div>
+  </div>
+  <hr style="margin: 40px 0; border: 0; height: 1px; background: #333;">
+  <div style="text-align: center; font-size: 13px; color: #aaa;">
+    © 2025 Supercell. All Rights Reserved.
+  </div>
+</footer>
+
+</body>
+</html>

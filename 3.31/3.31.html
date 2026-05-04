@@ -1,0 +1,93 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="w-full h-[100vhs] flex bg-black flex-col items-center overflow-y-scroll">
+    <header class="w-full h-[8vh] flex fixed justify-between">
+        <div class="flex items-end">
+            <img src="https://cdn.portal.mn/assets/mobile-logo.png" alt="" class="w-10 ml-30">
+            <h1 class="text-white text-[0.9cm] font-semibold">portal.mn</h1>
+            <h1 class="text-white text-[0.4cm] font-bold ml-5 mb-2">Шаг</h1>
+            <h1 class="text-white text-[0.4cm] font-bold ml-5 mb-2">Мерч</h1>
+            <h1 class="text-white text-[0.4cm] font-bold ml-5 mb-2">specials</h1>
+        </div>
+        <div class="flex w-auto h-auto mr-30 items-end">
+            <div class=" border-white border-3 rounded-full">
+                <p class="text-white font-semibold text-[0.6cm]  my-1 mx-2 ">Нэвтрэх / Бүртгүүлэх</p>
+            </div>
+            <div class="border-white border-1 rounded-full ml-5">
+                <p class="text-white font-semibold text-[0.6cm]  my-1 mx-2">EN</p>
+            </div>
+        </div>
+    </header>
+    <div class="h-auto w-[70vh] flex mt-30 flex-col items-center">
+        <img src="https://cdn.portal.mn/assets/mobile-logo.png" alt="" class="w-20 ">
+        <h1 class="text-white text-[0.7cm] mt-5 font-semibold">Нэвтрэх</h1>
+        <div>
+            <div class="flex mt-5">
+                <p class="text-orange-300 mr-1">*</p>
+                <p class="text-zinc-400">И-мэйл / Хэрэглэгчийн нэр</p>
+            </div>
+            <input type="text" placeholder="И-мэил хаяг эсвэл хэрэглэгчийн нэр оуулна уу." id="gm" class="bg-gray-800 text-zinc-400 rounded-[10px] w-[60vh] h-[7vh] pl-3 mt-1">
+        </div>
+        <div>
+            <div class="flex mt-6 justify-between">
+                <div class="flex">
+                    <p class="text-orange-300 mr-1">*</p>
+                    <p class="text-zinc-400">Нууц үг</p>
+                </div>
+                <button class="text-white">Нууц үг мартсан?</button>
+            </div>
+            <div class="bg-gray-800 rounded-[10px] w-[60vh] h-[7vh] flex pl-3 mt-1">
+                <input type="password" placeholder="Нууц үгээ оруулна уу." class="text-zinc-400 h-full w-full" id="passo">
+                <button onclick="change()"><?xml version="1.0" encoding="utf-8"?>
+<!-- License: Apache. Made by Iconscout: https://github.com/Iconscout/unicons -->
+<svg class="mr-2" fill="#FFFFFF" width="20px" height="20px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21.92,11.6C19.9,6.91,16.1,4,12,4S4.1,6.91,2.08,11.6a1,1,0,0,0,0,.8C4.1,17.09,7.9,20,12,20s7.9-2.91,9.92-7.6A1,1,0,0,0,21.92,11.6ZM12,18c-3.17,0-6.17-2.29-7.9-6C5.83,8.29,8.83,6,12,6s6.17,2.29,7.9,6C18.17,15.71,15.17,18,12,18ZM12,8a4,4,0,1,0,4,4A4,4,0,0,0,12,8Zm0,6a2,2,0,1,1,2-2A2,2,0,0,1,12,14Z"/></svg></button>
+            </div>
+            <button class="mt-7 bg-white rounded-[10px] w-[60vh] h-[7vh] flex pl-3 mt-1 text-blacks flex justify-center items-center font-[0.7cm] font-bold hover:bg-zinc-200" onclick="check()"">Нэвтрэх</button>
+        </div>
+        <div class="flex mt-5">
+            <p class="text-white mr-5">Privacy Policy</p>
+            <p class="text-white">Terms</p>
+        </div>
+        <div class="flex mt-10 mb-10">
+            <p class="text-white mr-2">Бүртгэлгүй бол</p>
+            <a href="" class="underline text-white">ЭНД ДАРНА УУ</a>
+        </div>
+        <div class="flex justify-evenly">
+            <p class="text-zinc-400">----------------------------</p>
+            <p class="text-zinc-400 mx-5">эсвэл</p>
+            <p class="text-zinc-400">----------------------------</p>
+        </div>
+        <button class="mb-10 mt-7 bg-white rounded-[10px] w-[60vh] h-[7vh] flex pl-3 mt-1 text-blacks flex justify-center items-center font-[0.7cm] font-bold hover:bg-zinc-200">
+            <img src="facebook-svgrepo-com.svg" alt="" class="w-8">
+            <h1 class="font-semibold ml-2">Continue with Facebook</h1>
+        </button>
+    </div>
+    <div class="w-full h-[40vh] border border-gray-800"></div>
+    <script>
+        let s = 0
+        const a = "tselmeg@gmail.com", b = "0107";
+        function check() {
+            let A = document.getElementById('gm')
+            let B = document.getElementById('passo')
+            if (a == A.value && b == B.value){
+                alert('correct')
+            }else {
+                alert('incorrect')
+            }
+        }
+        function change() {
+            let p = document.getElementById('passo')
+            if (p.type === 'password') {
+                p.type = 'text'
+            }else {
+                p.type = 'password'
+            }
+        }
+    </script>
+  </body>
+</html>

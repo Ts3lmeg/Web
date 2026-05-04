@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 26.5.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 512 512" style="enable-background:new 0 0 512 512;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#757575;}
+	.st1{fill:#757575;stroke:#757575;stroke-width:12;stroke-miterlimit:10;}
+</style>
+<g>
+	<path class="st0" d="M151.06,401.21h219.79c-17.17-20.62-59.9-35.23-109.89-35.23C210.96,365.97,168.24,380.58,151.06,401.21z"/>
+	<g>
+		<line class="st1" x1="125.68" y1="178.95" x2="386.32" y2="178.95"/>
+		<line class="st1" x1="190.22" y1="273.87" x2="125.68" y2="178.95"/>
+		<line class="st1" x1="190.22" y1="273.87" x2="329.43" y2="273.87"/>
+		<line class="st1" x1="386.32" y1="178.95" x2="329.43" y2="273.87"/>
+	</g>
+	<circle class="st0" cx="260.96" cy="222.39" r="78.13"/>
+	<polygon class="st0" points="260.96,373.77 226.27,316.19 191.58,258.61 260.96,258.61 330.34,258.61 295.65,316.19 	"/>
+	<rect x="183.23" y="110.79" class="st0" width="155.45" height="106.76"/>
+</g>
+</svg>

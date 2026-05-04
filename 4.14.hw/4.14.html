@@ -1,0 +1,141 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="flex justify-center items-center flex-col bg-[#f3f4f6] font-[Polaris]">
+    <header class="w-full h-20 border pl-5 bg-black flex items-center hidden sm:flex mb-10">
+        <h1 class="font-bold text-[1cm] text-white font-[Polaris]">Pocket Aces</h1>
+        <link href="YOUR_POLARIS_FONT_URL" rel="stylesheet">
+    </header>
+    <br>
+    <div class="w-[80%] h-auto bg-[#f3f4f6] grid grid-cols-1 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+        <div class="aspect-8/10 bg-black m-5 flex flex-col p-2">
+            <img src="" alt="" id="img1" class=" h-[95%] object-cover">
+            <h1 id="name1" class="text-white mt-2"></h1>
+            <p id="price1" class="text-white"></p>
+            <button placeholder="Add to cart" class="bg-black text-white">
+                <div class="w-full h-9 bg-white rounded-full mt-2 mb-2 text-black font-bold hover:bg-gradient-to-r hover:from-[#182425] hover:to-[#0e1f27] transition hover:text-white">Add to cart</div>
+            </button>
+        </div>
+                <div class="aspect-8/10 bg-black m-5 flex flex-col p-2">
+            <img src="" alt="" id="img2" class=" h-[95%] object-cover">
+            <h1 id="name2" class="text-white mt-2"></h1>
+            <p id="price2" class="text-white"></p>
+            <button placeholder="Add to cart" class="bg-black text-white">
+                <div class="w-full h-9 bg-white rounded-full mt-2 mb-2 text-black font-bold hover:bg-gradient-to-r hover:from-[#190d25] hover:to-[#302841] transition hover:text-white">Add to cart</div>
+            </button>
+        </div>
+                <div class="aspect-8/10 bg-black m-5 flex flex-col p-2">
+            <img src="" alt="" id="img3" class=" h-[95%] object-cover">
+            <h1 id="name3" class="text-white mt-2"></h1>
+            <p id="price3" class="text-white"></p>
+            <button placeholder="Add to cart" class="bg-black text-white">
+                <div class="w-full h-9 bg-white rounded-full mt-2 mb-2 text-black font-bold hover:bg-gradient-to-r hover:from-[#9b6d43] hover:to-[#ecc281] transition hover:text-white">Add to cart</div>
+            </button>
+        </div>
+                <div class="aspect-8/10 bg-black m-5 flex flex-col p-2">
+            <img src="" alt="" id="img4" class=" h-[95%] object-cover">
+            <h1 id="name4" class="text-white mt-2"></h1>
+            <p id="price4" class="text-white"></p>
+            <button placeholder="Add to cart" class="bg-black text-white">
+                <div class="w-full h-9 bg-white rounded-full mt-2 mb-2 text-black font-bold hover:bg-gradient-to-r hover:from-[#618d76] hover:to-[#719b79] transition hover:text-white">Add to cart</div>
+            </button>
+        </div>
+                <div class="aspect-8/10 bg-black m-5 flex flex-col p-2">
+            <img src="" alt="" id="img5" class=" h-[95%] object-cover">
+            <h1 id="name5" class="text-white mt-2"></h1>
+            <p id="price5" class="text-white"></p>
+            <button placeholder="Add to cart" class="bg-black text-white">
+                <div class="w-full h-9 bg-white rounded-full mt-2 mb-2 text-black font-bold hover:bg-gradient-to-r hover:from-[#9a6545] hover:to-[#c0936a] transition hover:text-white">Add to cart</div>
+            </button>
+        </div>
+                <div class="aspect-8/10 bg-black m-5 flex flex-col p-2">
+            <img src="" alt="" id="img6" class=" h-[95%] object-cover">
+            <h1 id="name6" class="text-white mt-2"></h1>
+            <p id="price6" class="text-white"></p>
+            <button placeholder="Add to cart" class="bg-black text-white">
+                <div class="w-full h-9 bg-white rounded-full mt-2 mb-2 text-black font-bold hover:bg-gradient-to-r hover:from-[#0c0f20] hover:to-[#87a7d7] transition hover:text-white">Add to cart</div>
+            </button>
+        </div>
+                <div class="aspect-8/10 bg-black m-5 flex flex-col p-2">
+            <img src="" alt="" id="img7" class=" h-[95%] object-cover">
+            <h1 id="name7" class="text-white mt-2"></h1>
+            <p id="price7" class="text-white"></p>
+            <button placeholder="Add to cart" class="bg-black text-white">
+                <div class="w-full h-9 bg-white rounded-full mt-2 mb-2 text-black font-bold hover:bg-gradient-to-r hover:from-[#9a6545] hover:to-[#c0936a] transition hover:text-white">Add to cart</div>
+            </button>
+        </div>
+        
+    </div>
+    <script>
+        let products = [
+            {
+                name: "PALM ISLE - LIMITED EDITION",
+                price: 49.79,
+                picture :"https://www.pocketaces.co/cdn/shop/files/POCKET_ACES_PAL_ISLE_LIMITED_EDITION_1_DESKTOP.jpg?v=1690077365&width=2000"
+            },
+            {
+                name:"ROYALS",
+                price: 39.72,
+                picture :"https://www.pocketaces.co/cdn/shop/files/POCKET_ACES_ROYALS_1_DESKTOP.jpg?v=1689558570&width=2000"
+            },
+            {
+                name:"GRAVITY/SOL",
+                price: 39.72,
+                picture: "https://www.pocketaces.co/cdn/shop/files/POCKET_ACES_GRAVITY_SOL_1_DESKTOP.jpg?v=1711255604&width=2000"
+            },
+            {
+                name:"SUPERNORMAL/MINT",
+                price:39.72,
+                picture:"https://www.pocketaces.co/cdn/shop/files/POCKET_ACES_SUPERNORMAL_MINT_1_DESKTOP.jpg?v=1717908072&width=2500"
+            },
+            {
+                name:"FOOL'S COURT",
+                price:49.79,
+                picture: "https://www.pocketaces.co/cdn/shop/files/POCKET_ACES_FOOLS_COURT_LIMITED_1_DESKTOP.jpg?v=1734157481&width=2500"
+            },
+            {
+                name:"NAVY/MIST",
+                price:39.72,
+                picture:"https://www.pocketaces.co/cdn/shop/files/POCKET_ACES_NAVY_MIST_1_DESKTOP.jpg?v=1689297062&width=2500"
+            },
+            {
+                name:"MAROON/GOLD",
+                price:39.72,
+                picture:"https://www.pocketaces.co/cdn/shop/files/POCKET_ACES_MAROON_GOLD_1_DESKTOP.jpg?v=1735064681&width=2500"
+            }
+        ]
+        document.getElementById('name1').innerText = products[0].name;
+        document.getElementById('price1').innerText = products[0].price;
+        const img1 = document.getElementById('img1');
+        img1.src = products[0].picture;
+        document.getElementById('name2').innerText = products[1].name;
+        document.getElementById('price2').innerText = products[1].price;
+        const img2 = document.getElementById('img2');
+        img2.src = products[1].picture;
+        document.getElementById('name3').innerText = products[2].name;
+        document.getElementById('price3').innerText = products[2].price;
+        const img3 = document.getElementById('img3');
+        img3.src = products[2].picture;
+        document.getElementById('name4').innerText = products[3].name;
+        document.getElementById('price4').innerText = products[3].price;
+        const img4= document.getElementById('img4');
+        img4.src = products[3].picture;
+        document.getElementById('name5').innerText = products[4].name;
+        document.getElementById('price5').innerText = products[4].price;
+        const img5 = document.getElementById('img5');
+        img5.src = products[4].picture;
+        document.getElementById('name6').innerText = products[5].name;
+        document.getElementById('price6').innerText = products[5].price;
+        const img6 = document.getElementById('img6');
+        img6.src = products[5].picture;
+        document.getElementById('name7').innerText = products[6].name;
+        document.getElementById('price7').innerText = products[6].price;
+        const img7 = document.getElementById('img7');
+        img7.src = products[6].picture;
+    </script>
+  </body>
+</html>

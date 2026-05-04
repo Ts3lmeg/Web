@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="w-full height-auto py-[10px]">
+    <ul id="userList" class="grid grid-cols-4 md: grid-cols-1 gap-4"></ul>
+    <script>
+       async function loadUsers() {
+const list = document.getElementById("userList");
+list.innerText = "Loading...";
+
+const res = await fetch("https://jsonplaceholder.typicode.com/users");
+const users = await res.json();
+
+list.innerText = "";
+
+users.map(user => {
+const li = document.createElement("li");
+
+li.className = "p-4 bg-white rounded shadow flex flex-col";
+li.innerHTML = `
+<p>${user.name}</p>
+<p>${user.email}</p>
+<p>${user.address.city}</p>
+
+`;
+
+list.appendChild(li);
+});
+}
+
+loadUsers();
+    </script>
+</body>
+</html>

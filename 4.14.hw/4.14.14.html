@@ -1,0 +1,118 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="flex justify-center items-center flex-col bg-[#f3f4f6] font-[Polaris]">
+    
+    <header class="w-full h-20 border pl-5 bg-black flex items-center hidden sm:flex mb-10">
+        <h1 class="font-bold text-[1cm] text-white">Gaming Hub</h1>
+    </header>
+
+    <div class="w-[80%] h-auto bg-[#f3f4f6] grid grid-cols-1 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+
+        <!-- Card -->
+        <div class="aspect-8/10 bg-black m-5 flex flex-col p-2">
+            <img id="img1" class="h-[95%] object-cover">
+            <h1 id="name1" class="text-white mt-2"></h1>
+            <p id="price1" class="text-white"></p>
+            <button class="bg-white rounded-full mt-2 mb-2 text-black font-bold h-9 hover:bg-gray-300">
+                Add to cart
+            </button>
+        </div>
+
+        <!-- repeat cards (same as yours) -->
+        <div class="aspect-8/10 bg-black m-5 flex flex-col p-2">
+            <img id="img2" class="h-[95%] object-cover">
+            <h1 id="name2" class="text-white mt-2"></h1>
+            <p id="price2" class="text-white"></p>
+            <button class="bg-white rounded-full mt-2 mb-2 text-black font-bold h-9">Add to cart</button>
+        </div>
+
+        <div class="aspect-8/10 bg-black m-5 flex flex-col p-2">
+            <img id="img3" class="h-[95%] object-cover">
+            <h1 id="name3" class="text-white mt-2"></h1>
+            <p id="price3" class="text-white"></p>
+            <button class="bg-white rounded-full mt-2 mb-2 text-black font-bold h-9">Add to cart</button>
+        </div>
+
+        <div class="aspect-8/10 bg-black m-5 flex flex-col p-2">
+            <img id="img4" class="h-[95%] object-cover">
+            <h1 id="name4" class="text-white mt-2"></h1>
+            <p id="price4" class="text-white"></p>
+            <button class="bg-white rounded-full mt-2 mb-2 text-black font-bold h-9">Add to cart</button>
+        </div>
+
+        <div class="aspect-8/10 bg-black m-5 flex flex-col p-2">
+            <img id="img5" class="h-[95%] object-cover">
+            <h1 id="name5" class="text-white mt-2"></h1>
+            <p id="price5" class="text-white"></p>
+            <button class="bg-white rounded-full mt-2 mb-2 text-black font-bold h-9">Add to cart</button>
+        </div>
+
+        <div class="aspect-8/10 bg-black m-5 flex flex-col p-2">
+            <img id="img6" class="h-[95%] object-cover">
+            <h1 id="name6" class="text-white mt-2"></h1>
+            <p id="price6" class="text-white"></p>
+            <button class="bg-white rounded-full mt-2 mb-2 text-black font-bold h-9">Add to cart</button>
+        </div>
+
+        <div class="aspect-8/10 bg-black m-5 flex flex-col p-2">
+            <img id="img7" class="h-[95%] object-cover">
+            <h1 id="name7" class="text-white mt-2"></h1>
+            <p id="price7" class="text-white"></p>
+            <button class="bg-white rounded-full mt-2 mb-2 text-black font-bold h-9">Add to cart</button>
+        </div>
+
+    </div>
+
+    <script>
+        let products = [
+            {
+                name: "RGB Gaming Keyboard",
+                price: 79.99,
+                picture: "https://images.unsplash.com/photo-1587829741301-dc798b83add3"
+            },
+            {
+                name: "Gaming Mouse Pro",
+                price: 49.99,
+                picture: "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7"
+            },
+            {
+                name: "Curved Monitor",
+                price: 299.99,
+                picture: "https://images.unsplash.com/photo-1587202372775-e229f172b9d7"
+            },
+            {
+                name: "Gaming Chair",
+                price: 199.99,
+                picture: "https://images.unsplash.com/photo-1598550476439-6847785fcea6"
+            },
+            {
+                name: "Headset Surround Sound",
+                price: 89.99,
+                picture: "https://images.unsplash.com/photo-1585386959984-a4155224a1ad"
+            },
+            {
+                name: "Mouse Pad XL",
+                price: 19.99,
+                picture: "https://images.unsplash.com/photo-1616627454190-27b1e58f7b73"
+            },
+            {
+                name: "Streaming Mic",
+                price: 129.99,
+                picture: "https://images.unsplash.com/photo-1580894894513-541e068a3e2b"
+            }
+        ];
+
+        for (let i = 0; i < products.length; i++) {
+            document.getElementById(name${i+1}).innerText = products[i].name;
+            document.getElementById(price${i+1}).innerText = "$" + products[i].price;
+            document.getElementById(img${i+1}).src = products[i].picture;
+        }
+    </script>
+
+  </body>
+</html>
